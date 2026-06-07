@@ -1,5 +1,4 @@
-﻿using System;
-
+﻿
 namespace GitBranchDemo
 {
     internal class Program
