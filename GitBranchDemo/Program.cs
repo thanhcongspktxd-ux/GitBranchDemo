@@ -6,7 +6,13 @@ namespace GitBranchDemo
         static void Main(string[] args)
         {
             Console.WriteLine("Git Branch Demo");
-            Console.ReadKey();
+
+            DrawCircle();
+        }
+
+        static void DrawCircle()
+        {
+            Console.WriteLine("Draw Circle Command");
         }
     }
 }
