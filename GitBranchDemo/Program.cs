@@ -6,7 +6,13 @@ namespace GitBranchDemo
         static void Main(string[] args)
         {
             Console.WriteLine("Git Branch Demo");
-            Console.ReadKey();
+
+            CreateLayer();
+        }
+
+        static void CreateLayer()
+        {
+            Console.WriteLine("Create Layer Command");
         }
     }
 }
